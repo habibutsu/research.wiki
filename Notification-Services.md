@@ -6,3 +6,8 @@ Review of existing services for notifications
 ### publish-subscribe service
 * [Pusher](https://pusher.com/)
 * [fanout.io](https://fanout.io/)
+
+### Mobile notifications
+* [OneSignal](https://onesignal.com/)
+
+### sms
