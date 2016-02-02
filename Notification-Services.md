@@ -1,3 +1,8 @@
 Review of existing services for notifications
 
-* [Mandril](http://mandrill.com/) - emails
+### emails
+* [Mandril](http://mandrill.com/)
+
+### publish-subscribe service
+* [Pusher](https://pusher.com/)
+* [fanout.io](https://fanout.io/)
