@@ -8,6 +8,18 @@ Review of existing services for notifications
 * [fanout.io](https://fanout.io/)
 
 ### Mobile notifications
-* [OneSignal](https://onesignal.com/)
 
-### sms
+* [OneSignal](https://onesignal.com/)
+* [Urban Airship](http://urbanairship.com/)
+* [Carnival](http://carnival.io)
+* [Pushwoosh](https://www.pushwoosh.com/)
+* [Parse](https://parse.com)
+* [Pushover](https://pushover.net/)
+* [PushBots](https://pushbots.com)
+* [Appery.io](https://appery.io/)
+
+### SMS & Voice
+
+* [Nexmo](https://www.nexmo.com/)
+* [Infobip](http://www.infobip.com/)
+* [Twilio](https://www.twilio.com)
