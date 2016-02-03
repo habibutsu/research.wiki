@@ -6,7 +6,7 @@ http://docs.pushwoosh.com/docs
 
 ### /createMessage
 
-```json
+```java
 {
     "request": {
         "application": "APPLICATION_CODE",
@@ -20,7 +20,7 @@ http://docs.pushwoosh.com/docs
 }
 ```
 
-```json
+```java
 {
    "request":{
       "application":"APPLICATION_CODE",
@@ -138,7 +138,7 @@ http://docs.pushwoosh.com/docs
 
 ### /registerDevice
 
-```json
+```java
 {
    "request":{
       "application":"APPLICATION_CODE",
@@ -153,7 +153,7 @@ http://docs.pushwoosh.com/docs
 
 ### /unregisterDevice
 
-```json
+```java
 {
    "request":{
       "application":"APPLICATION_CODE",
