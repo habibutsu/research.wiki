@@ -2,6 +2,7 @@ Review of existing services for notifications
 
 ### emails
 * [Mandril](http://mandrill.com/)
+* [Emarsys](http://www.emarsys.com/ru/)
 
 ### publish-subscribe service
 * [Pusher](https://pusher.com/)
