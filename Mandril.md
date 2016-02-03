@@ -114,3 +114,24 @@ Example Request JSON
     "send_at": "example send_at"
 }
 ```
+
+### Templates Calls
+
+/templates/add.json
+***
+
+```json
+{
+    "key": "example key",
+    "name": "Example Template",
+    "from_email": "from_email@example.com",
+    "from_name": "Example Name",
+    "subject": "example subject",
+    "code": "<div>example code</div>",
+    "text": "Example text content",
+    "publish": false,
+    "labels": [
+        "example-label"
+    ]
+}
+```
