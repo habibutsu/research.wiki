@@ -3,6 +3,8 @@ Review of existing services for notifications
 ### emails
 * [Mandril](http://mandrill.com/)
 * [Emarsys](http://www.emarsys.com/ru/)
+* [Sendgrid](https://sendgrid.com/)
+* [SendinBlue](https://www.sendinblue.com/)
 
 ### publish-subscribe service
 * [Pusher](https://pusher.com/)
