@@ -6,9 +6,13 @@ Review of existing services for notifications
 * [Sendgrid](https://sendgrid.com/)
 * [SendinBlue](https://www.sendinblue.com/)
 
-### publish-subscribe service
+### publish-subscribe
+
 * [Pusher](https://pusher.com/)
 * [fanout.io](https://fanout.io/)
+* [dweet.io](http://dweet.io/)
+* [PubHub](https://www.pubnub.com/)
+* [socket.io](http://socket.io/)
 
 ### Mobile notifications
 
