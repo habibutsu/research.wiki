@@ -10,7 +10,7 @@ Review of existing services for notifications
 
 * [Pusher](https://pusher.com/) (Ruby, Haskell, Redis)
 * [fanout.io](https://fanout.io/) (Pushpin, Django, RethinkDB)
-* [dweet.io](http://dweet.io/)
+* [dweet.io](http://dweet.io/) (Node.js, MongoDB, AWS, MQTT, express.js, socket.io. puppet/chef.)
 * [PubHub](https://www.pubnub.com/)
 * [socket.io](http://socket.io/)
 * [PubNub](https://www.pubnub.com/) (Python, NoSQL)
