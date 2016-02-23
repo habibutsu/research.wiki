@@ -8,11 +8,13 @@ Review of existing services for notifications
 
 ### publish-subscribe
 
-* [Pusher](https://pusher.com/) (Haskell)
+* [Pusher](https://pusher.com/) (Ruby, Haskell, Redis)
 * [fanout.io](https://fanout.io/) (Pushpin, Django, RethinkDB)
 * [dweet.io](http://dweet.io/)
 * [PubHub](https://www.pubnub.com/)
 * [socket.io](http://socket.io/)
+* [PubNub](https://www.pubnub.com/)
+* [Firebase](https://www.firebase.com/)
 
 ### Mobile notifications
 
@@ -24,6 +26,7 @@ Review of existing services for notifications
 * [Pushover](https://pushover.net/)
 * [PushBots](https://pushbots.com)
 * [Appery.io](https://appery.io/)
+* [PubNub](https://www.pubnub.com/)
 
 ### SMS & Voice
 
