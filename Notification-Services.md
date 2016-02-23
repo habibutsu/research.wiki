@@ -13,7 +13,7 @@ Review of existing services for notifications
 * [dweet.io](http://dweet.io/)
 * [PubHub](https://www.pubnub.com/)
 * [socket.io](http://socket.io/)
-* [PubNub](https://www.pubnub.com/)
+* [PubNub](https://www.pubnub.com/) (Python, NoSQL)
 * [Firebase](https://www.firebase.com/)
 
 ### Mobile notifications
