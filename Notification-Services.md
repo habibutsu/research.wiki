@@ -9,7 +9,7 @@ Review of existing services for notifications
 ### publish-subscribe
 
 * [Pusher](https://pusher.com/) (Haskell)
-* [fanout.io](https://fanout.io/) (Pushpi, Django, RethinkDB)
+* [fanout.io](https://fanout.io/) (Pushpin, Django, RethinkDB)
 * [dweet.io](http://dweet.io/)
 * [PubHub](https://www.pubnub.com/)
 * [socket.io](http://socket.io/)
