@@ -1,1 +1,1 @@
-* [Notification-Services](/Notification-Services)
+* [Notification-Services](Notification-Services)
