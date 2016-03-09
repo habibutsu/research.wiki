@@ -108,6 +108,7 @@ Unified Queries for Java. Querydsl is compact, safe and easy to learn.
 Parser for RSQL / FIQL – query language for RESTful APIs
 
 * Web-site: https://github.com/jirutka/rsql-parser
+* Programming Language: Java
 
 ## Other usefull links
 
