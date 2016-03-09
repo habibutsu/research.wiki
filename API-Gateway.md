@@ -91,6 +91,24 @@ A data query language and runtime
 * [Presentation video](https://www.youtube.com/watch?v=9sc8Pyc51uU)
 * [Unofficial Relay FAQ (by Greg Hurrell)](https://gist.github.com/wincent/598fa75e22bdfa44cf47)
 
+
+#### OData
+An open protocol to allow the creation and consumption of queryable and interoperable RESTful APIs in a simple and standard way.
+
+* Web-site: http://www.odata.org/
+
+
+#### Querydsl
+Unified Queries for Java. Querydsl is compact, safe and easy to learn.
+
+* Web-site: http://www.querydsl.com/
+
+#### RSQL / FIQL parser
+
+Parser for RSQL / FIQL – query language for RESTful APIs
+
+* Web-site: https://github.com/jirutka/rsql-parser
+
 ## Other usefull links
 
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
