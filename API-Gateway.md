@@ -30,5 +30,6 @@ The API Gateway is responsible for:
 #### GraphQL
 * Web-site: http://graphql.org/
 * [Presentation video](https://www.youtube.com/watch?v=9sc8Pyc51uU)
+* [Unofficial Relay FAQ (by Greg Hurrell)](https://gist.github.com/wincent/598fa75e22bdfa44cf47)
 
 A data query language and runtime
