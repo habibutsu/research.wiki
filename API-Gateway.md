@@ -33,7 +33,7 @@ The API Gateway is responsible for:
 
 #### Stitch
 
-Library for composing RPC services (not open-sourced)
+Library for composing RPC services (**not open-sourced**)
 
 * Programming Language: Scala
 * [Introducing Stitch](https://engineering.twitter.com/university/videos/introducing-stitch)
