@@ -26,7 +26,17 @@ The API Gateway is responsible for:
 
 #### Haxl
 * Web-site: https://github.com/facebook/Haxl
+* Programming Language: Haskell
 * [The Story of Haxl](https://code.facebook.com/posts/302060973291128/open-sourcing-haxl-a-library-for-haskell/) explains how Haxl came about at Facebook, and discusses our particular use case.
+* [There is no Fork: an Abstraction for Efficient, Concurrent, and Concise Data Access](http://community.haskell.org/~simonmar/papers/haxl-icfp14.pdf)
+* [ICFP 2014: There is no Fork: Abstraction for Efficient, Concurrent, Concise Data Access](https://www.youtube.com/watch?v=jG9PWdV1wso) (Video)
+
+#### Stitch
+
+Library for composing RPC services (not open-sourced)
+
+* Programming Language: Scala
+* [Introducing Stitch](https://engineering.twitter.com/university/videos/introducing-stitch)
 
 #### GraphQL
 * Web-site: http://graphql.org/
@@ -34,3 +44,6 @@ The API Gateway is responsible for:
 * [Unofficial Relay FAQ (by Greg Hurrell)](https://gist.github.com/wincent/598fa75e22bdfa44cf47)
 
 A data query language and runtime
+
+## Other usefull links
+
