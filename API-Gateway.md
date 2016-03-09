@@ -34,6 +34,13 @@ API Umbrella is an open source API management platform for exposing web service 
 * Programming Language: Java
 
 
+#### vamp
+
+Vamp, or the Very Awesome Microservices Platform, takes the pain out of running complex and critical service based architectures.
+
+* Web-site: http://vamp.io/
+* Programming Language: Go
+
 ## Libraries
 
 #### Haxl
