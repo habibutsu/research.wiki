@@ -123,5 +123,6 @@ Parser for RSQL / FIQL – query language for RESTful APIs
 * [FUNCTIONAL PEARLS - A Poor Man's Concurrency Monad](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.39.8039&rep=rep1&type=pdf)
 * [Applicatives, Monads and Concurrency](https://tangledw3b.wordpress.com/2015/02/12/applicatives-monads-and-concurrency/)
 * [Theorems for free! - Philip Wadler](http://www.mpi-sws.org/~dreyer/tor/papers/wadler.pdf) (fmap = liftM)
-* [Cypher Query Language](http://neo4j.com/developer/cypher-query-language/)
+* [Cypher Query Language](http://neo4j.com/developer/cypher-query-language/) (neo4j)
+* [Graph Databases for Beginners: Why a Database Query Language Matters](http://neo4j.com/blog/why-database-query-language-matters/) (Neo4j Blog)
 * [Query Languages for Graph Databases](http://users.dcc.uchile.cl/~pbarcelo/wood.pdf)
