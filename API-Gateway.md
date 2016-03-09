@@ -97,3 +97,6 @@ A data query language and runtime
 * [Reactive Programming in the Netflix API with RxJava](http://techblog.netflix.com/2013/02/rxjava-netflix-api.html)
 * [Combining Deep and Shallow Embedding for EDSL](http://www.cse.chalmers.se/~emax/documents/svenningsson2013combining.pdf)
 * [ReactiveX](http://reactivex.io/) - An API for asynchronous programming with observable streams
+* [A Practical Theory of Language-Integrated Query](http://homepages.inf.ed.ac.uk/slindley/papers/practical-theory-of-linq.pdf)
+* [Typed Tagless Interpretations and Typed Compilation](http://okmij.org/ftp/tagless-final/)
+* [Finally, Safely-Extensible and Efficient Language-Integrated Query](http://okmij.org/ftp/meta-programming/quel.pdf) (Quel)
