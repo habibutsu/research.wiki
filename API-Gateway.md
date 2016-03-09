@@ -20,45 +20,45 @@ A free, locally hosted API management solution. A proxy for your api, statistics
 
 * Web-site: http://apiaxle.com/
 * Github: https://github.com/apiaxle/apiaxle/
-* Programming Language: CoffeeScript
+* Programming Language: **CoffeeScript**
 
 #### Tyk
 * Web-site: https://tyk.io/
-* Programming Language: Go
+* Programming Language: **Go**
 
 #### Kong
 * Web-site: https://getkong.org/
-* Programming Language: Lua
+* Programming Language: **Lua**
 
 #### API Umbrella
 
 API Umbrella is an open source API management platform for exposing web service APIs.
 
 * Web-site: http://apiumbrella.io/
-* Programming Language: Lua
+* Programming Language: **Lua**
 
 #### WSO2 API Manager
 * Web-site: http://wso2.com/api-management/try-it/
-* Programming Language: Java
+* Programming Language: **Java**
 
 #### Rackla
 
 * Web-site: http://rackla.org/
-* Programming Language: Elixir
+* Programming Language: **Elixir**
 
 #### vamp
 
 Vamp, or the Very Awesome Microservices Platform, takes the pain out of running complex and critical service based architectures.
 
 * Web-site: http://vamp.io/
-* Programming Language: Go
+* Programming Language: **Go**
 
 #### Zuul
 
 Zuul is an edge service that provides dynamic routing, monitoring, resiliency, security, and more.
 
 * Web-site: https://github.com/Netflix/zuul
-* Programming Language: Java
+* Programming Language: **Java**
 
 
 ## Libraries
