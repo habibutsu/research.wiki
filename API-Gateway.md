@@ -100,3 +100,7 @@ A data query language and runtime
 * [A Practical Theory of Language-Integrated Query](http://homepages.inf.ed.ac.uk/slindley/papers/practical-theory-of-linq.pdf)
 * [Typed Tagless Interpretations and Typed Compilation](http://okmij.org/ftp/tagless-final/)
 * [Finally, Safely-Extensible and Efficient Language-Integrated Query](http://okmij.org/ftp/meta-programming/quel.pdf) (Quel)
+* [A Concurrency Monad Based on Constructor Primitives](http://www.diss.fu-berlin.de/docs/servlets/MCRFileNodeServlet/FUDOCS_derivate_000000000279/tr-b-95-01.pdf)
+* [FUNCTIONAL PEARLS - A Poor Man's Concurrency Monad](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.39.8039&rep=rep1&type=pdf)
+* [Applicatives, Monads and Concurrency](https://tangledw3b.wordpress.com/2015/02/12/applicatives-monads-and-concurrency/)
+* [Theorems for free! - Philip Wadler](http://www.mpi-sws.org/~dreyer/tor/papers/wadler.pdf) (fmap = liftM)
