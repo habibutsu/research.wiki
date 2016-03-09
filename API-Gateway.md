@@ -63,6 +63,18 @@ Zuul is an edge service that provides dynamic routing, monitoring, resiliency, s
 
 ## Libraries
 
+#### API Blueprint
+
+API Blueprint. A powerful high-level API description language for web APIs.
+
+* Web-site: https://apiblueprint.org/
+
+#### swagger
+
+Swagger is a simple yet powerful representation of your RESTful API.
+
+* Web-site: http://swagger.io/
+
 #### Haxl
 * Web-site: https://github.com/facebook/Haxl
 * Programming Language: Haskell
