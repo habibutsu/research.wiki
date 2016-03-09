@@ -33,6 +33,10 @@ API Umbrella is an open source API management platform for exposing web service 
 * Web-site: http://wso2.com/api-management/try-it/
 * Programming Language: Java
 
+#### Rackla
+
+* Web-site: http://rackla.org/
+* Programming Language: Elixir
 
 #### vamp
 
