@@ -14,6 +14,14 @@ The API Gateway is responsible for:
 
 ## Services
 
+#### ApiAxle
+
+A free, locally hosted API management solution. A proxy for your api, statistics for your api & a powerful api of its own.
+
+* Web-site: http://apiaxle.com/
+* Github: https://github.com/apiaxle/apiaxle/
+* Programming Language: CoffeeScript
+
 #### Tyk
 * Web-site: https://tyk.io/
 * Programming Language: Go
@@ -44,6 +52,14 @@ Vamp, or the Very Awesome Microservices Platform, takes the pain out of running 
 
 * Web-site: http://vamp.io/
 * Programming Language: Go
+
+#### Zuul
+
+Zuul is an edge service that provides dynamic routing, monitoring, resiliency, security, and more.
+
+* Web-site: https://github.com/Netflix/zuul
+* Programming Language: Java
+
 
 ## Libraries
 
