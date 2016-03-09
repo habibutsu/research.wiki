@@ -26,6 +26,7 @@ The API Gateway is responsible for:
 
 #### Haxl
 * Web-site: https://github.com/facebook/Haxl
+* [The Story of Haxl](https://code.facebook.com/posts/302060973291128/open-sourcing-haxl-a-library-for-haskell/) explains how Haxl came about at Facebook, and discusses our particular use case.
 
 #### GraphQL
 * Web-site: http://graphql.org/
