@@ -24,7 +24,15 @@ The API Gateway is responsible for:
 
 #### API Umbrella
 
+API Umbrella is an open source API management platform for exposing web service APIs.
+
 * Web-site: http://apiumbrella.io/
+* Programming Language: Lua
+
+#### WSO2 API Manager
+* Web-site: http://wso2.com/api-management/try-it/
+* Programming Language: Java
+
 
 ## Libraries
 
@@ -34,6 +42,7 @@ The API Gateway is responsible for:
 * [The Story of Haxl](https://code.facebook.com/posts/302060973291128/open-sourcing-haxl-a-library-for-haskell/) explains how Haxl came about at Facebook, and discusses our particular use case.
 * [There is no Fork: an Abstraction for Efficient, Concurrent, and Concise Data Access](http://community.haskell.org/~simonmar/papers/haxl-icfp14.pdf)
 * [ICFP 2014: There is no Fork: Abstraction for Efficient, Concurrent, Concise Data Access](https://www.youtube.com/watch?v=jG9PWdV1wso) (Video)
+* [The Haxl Project at Facebook](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/31/slides/simon.pdf) (Slides)
 
 #### Stitch
 
@@ -57,3 +66,4 @@ A data query language and runtime
 
 ## Other usefull links
 
+* [Reactive Programming in the Netflix API with RxJava](http://techblog.netflix.com/2013/02/rxjava-netflix-api.html)
