@@ -38,6 +38,12 @@ Library for composing RPC services (**not open-sourced**)
 * Programming Language: Scala
 * [Introducing Stitch](https://engineering.twitter.com/university/videos/introducing-stitch)
 
+#### Muse
+
+* Programming Language: Clojure
+* Web-site: https://github.com/kachayev/muse
+
+
 #### GraphQL
 * Web-site: http://graphql.org/
 * [Presentation video](https://www.youtube.com/watch?v=9sc8Pyc51uU)
