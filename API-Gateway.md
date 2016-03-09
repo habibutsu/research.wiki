@@ -3,8 +3,8 @@
 [API-Gateway](http://microservices.io/patterns/apigateway.html) - is a [microservices pattern](http://microservices.io/patterns/microservices.html) for building of the single entry point for all other APIs and encapsulate the internal system architecture.
 
 The API Gateway is responsible for:
- * routing of request to other services
- * protocol tranlation
+ * routing of request to other services (batching, chaining, URL mapping)
+ * tranlation protocol (content transformation)
  * authentication and authorization
  * rate limits
  * logging
