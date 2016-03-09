@@ -76,3 +76,4 @@ A data query language and runtime
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
 * [Reactive Programming in the Netflix API with RxJava](http://techblog.netflix.com/2013/02/rxjava-netflix-api.html)
 * [Combining Deep and Shallow Embedding for EDSL](http://www.cse.chalmers.se/~emax/documents/svenningsson2013combining.pdf)
+* [ReactiveX](http://reactivex.io/) - An API for asynchronous programming with observable streams
