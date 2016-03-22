@@ -180,6 +180,29 @@ http://erlang.2086793.n4.nabble.com/about-the-use-of-parametrized-modules-td3216
 
 Thread in maillist: [Is -extends() used in any projects?](http://erlang.org/pipermail/erlang-questions/2013-January/071828.html)
 
+## О декораторах (аннтотациях)
+
+```python
+@bar
+def foo(a1, a2):
+    pass
+```
+
+```java
+public class Example {
+    @Bar
+    void foo(int a1, int a2) {
+    }
+}
+```
+
+```erlang
+
+foo(A1, A2) ->
+    bar(fun() ->
+        ok
+    end).
+```
 # Ссылки
 
 - [Why OO Sucks by Joe Armstrong](http://harmful.cat-v.org/software/OO_programming/why_oo_sucks)
