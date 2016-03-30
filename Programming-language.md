@@ -31,7 +31,7 @@ type Functor{a,b} as f:
 # fmap f (Just a)      = Just (f a)
 
 type Maybe(Functor):
+    v :: {T|Nothing}
 
-    def fmap(f, :nothing):
-            
+    def fmap(f): pass
 ```
