@@ -22,9 +22,10 @@ def square{T}(value: T) -> T:
 ### Types
 
 ```python
-type Functor as f:
+type Functor{a,b} as f:
 
-    def fmap :: (a -> b) -> f a -> f b
+    #def fmap :: (a -> b) -> f a -> f b
+    def fmap(fn: (a->b), arg: a) -> b: pass
 
 #fmap _ Nothing       = Nothing
 # fmap f (Just a)      = Just (f a)
