@@ -1,0 +1,36 @@
+YAPL - Yet another programming language
+
+* optional typing
+
+###  Functions
+
+```python
+def square(value: int) -> int:
+    return value * value
+```
+Or equivalent without types
+
+```python
+def square(value):
+    return value * value
+
+# that is correspond
+def square{T}(value: T) -> T:
+    return value * value
+```
+
+### Types
+
+```python
+type Functor as f:
+
+    def fmap :: (a -> b) -> f a -> f b
+
+#fmap _ Nothing       = Nothing
+# fmap f (Just a)      = Just (f a)
+
+type Maybe(Functor):
+
+    def fmap(f, :nothing):
+            
+```
