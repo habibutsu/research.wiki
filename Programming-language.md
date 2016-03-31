@@ -30,8 +30,8 @@ type Functor{a,b} as f:
 #fmap _ Nothing       = Nothing
 # fmap f (Just a)      = Just (f a)
 
-type Maybe(Functor):
+type Maybe{T}(Functor):
     v :: {T|Nothing}
 
-    def fmap(f): pass
+    def fmap(f: (a->b)): pass
 ```
