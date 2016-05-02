@@ -19,7 +19,7 @@ Bytes (??)
 ```
 > b"\xce\xb1\xce\xac"
 > b"abc" 
-> b"asd{a, b}" = 'asdf'
+> b"{a, b}" = 'asdf'
 > a
 97
 > b
