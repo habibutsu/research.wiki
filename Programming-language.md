@@ -10,8 +10,14 @@ YAPL - Yet another programming language
 > 1.0       # float
 > :atom     # atom/symbol
 > "string"  # str
+> 'bytes'   # bytes
 > []        # list
 > {}        # tuple
+```
+
+```
+> '\xce\xb1\xce\xac'
+> 'abc' 
 ```
 
 ### Variables
