@@ -5,20 +5,25 @@ YAPL - Yet another programming language
 ### Basic types
 
 ```
-> 1         # int
-> 0x2       # int
-> 1.0       # float
-> :atom     # atom/symbol
-> "string"  # str
-> 'bytes'   # bytes
-> []        # list
-> {}        # tuple
+> 1           # int
+> 0x2         # int
+> 1.0         # float
+> :atom       # atom/symbol
+> 'some atom' # atom (??)
+> "string"    # str
+> []          # list
+> {}          # tuple
 ```
 
+Bytes (??)
 ```
-> '\xce\xb1\xce\xac'
-> 'abc' 
-> 'a:10, b:12' = 'sdfsdf'
+> b"\xce\xb1\xce\xac"
+> b"abc" 
+> b"asd{a, b}" = 'asdf'
+> a
+97
+> b
+b"sdf"
 ```
 
 ### Variables
