@@ -2,6 +2,35 @@ YAPL - Yet another programming language
 
 * optional typing
 
+### Variables
+
+By default all variables - immutable
+
+```
+> a = 1
+> a = 2
+** (MatchError) no match of right hand side value: 2
+```
+
+But you can rebind name
+
+```
+> a = 1
+> a := 2
+> a
+2
+```
+
+
+```elixir
+> ok_result = {:ok, "some value"}
+> error_result = {:error, "some reason"}
+> {:ok, v} = ok_result
+> v
+"some value"
+> 
+```
+
 ###  Functions
 
 ```python
