@@ -17,8 +17,8 @@ YAPL - Yet another programming language
 
 Bytes (??)
 ```
-> b"\xce\xb1\xce\xac"
-> b"abc" 
+> b"{97, 98, 99, 100}"
+b"abcd"
 > b"{a, b}" = 'asdf'
 > a
 97
