@@ -4,7 +4,7 @@ YAPL - Yet another programming language
 
 ### Basic types
 
-```
+```elixir
 > 1           # int
 > 0x2         # int
 > 1.0         # float
@@ -13,10 +13,12 @@ YAPL - Yet another programming language
 > "string"    # str
 > []          # list
 > {}          # tuple
+> 
 ```
 
-Bytes (??)
-```
+#### Bytes literal
+
+```python3
 > b"{97, 98, 99, 100}"
 b"abcd"
 > b"{a, b}" = 'asdf'
@@ -24,6 +26,12 @@ b"abcd"
 97
 > b
 b"sdf"
+
+> "value = {v}".format(v=123)
+"value = 123"
+> "value = {w}" = "value = 321"
+> w
+"321
 ```
 
 ### Variables
