@@ -18,6 +18,7 @@ YAPL - Yet another programming language
 ```
 > '\xce\xb1\xce\xac'
 > 'abc' 
+> 'a:10, b:12' = 'sdfsdf'
 ```
 
 ### Variables
