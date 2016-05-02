@@ -2,6 +2,18 @@ YAPL - Yet another programming language
 
 * optional typing
 
+### Basic types
+
+```
+> 1         # int
+> 0x2       # int
+> 1.0       # float
+> :atom     # atom/symbol
+> "string"  # str
+> []        # list
+> {}        # tuple
+```
+
 ### Variables
 
 By default all variables - immutable
