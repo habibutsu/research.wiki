@@ -10,8 +10,8 @@ YAPL - Yet another programming language
 > 1.0                # float
 > 'some atom'        # atom/symbol
 > "string"           # str
-> [1, 2, 3]          # list
 > {"a", "b", "c"}    # tuple
+> [1, 2, 3]          # list
 > ['key'=>"value"]   # dict
 ```
 
