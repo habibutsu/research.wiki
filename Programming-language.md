@@ -100,3 +100,9 @@ type Maybe{T}(Functor):
 
     def fmap(f: (a->b)): pass
 ```
+
+## Libraries
+
+* http://libuv.org/
+* https://www.actor-framework.org/
+* http://libcds.sourceforge.net/  (https://habrahabr.ru/post/195770/)
