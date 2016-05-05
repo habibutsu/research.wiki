@@ -8,7 +8,6 @@ YAPL - Yet another programming language
 > 1           % int
 > 0x2         % int
 > 1.0         % float
-> `atom       % atom/symbol
 > 'some atom' % atom/symbol
 > "string"    % str
 > []          % list
