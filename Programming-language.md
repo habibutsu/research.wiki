@@ -13,7 +13,7 @@ YAPL - Yet another programming language
 > "string"    # str
 > []          # list
 > {}          # tuple
-> 
+> #[]         # dict
 ```
 
 #### Bytes literal
