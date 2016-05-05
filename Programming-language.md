@@ -107,7 +107,8 @@ type Maybe{T}(Functor):
 * https://www.actor-framework.org/
 * http://libcds.sourceforge.net/  (https://habrahabr.ru/post/195770/)
 
-## Articles
+## Articles & links
 
 * [Let's Write an LLVM Specializer for Python!](http://dev.stephendiehl.com/numpile/)
 * [Code generation to LLVM IR](http://llvm.org/docs/tutorial/LangImpl3.html)
+* [Implementing a code generator with libclang](https://github.com/sztomi/code-generator)
