@@ -103,6 +103,7 @@ type Maybe{T}(Functor):
 
 ## Libraries
 
+* http://libevent.org/
 * http://libuv.org/
 * https://www.actor-framework.org/
 * http://libcds.sourceforge.net/  (https://habrahabr.ru/post/195770/)
