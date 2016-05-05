@@ -5,15 +5,15 @@ YAPL - Yet another programming language
 ### Basic types
 
 ```elixir
-> 1           # int
-> 0x2         # int
-> 1.0         # float
-> `atom       # atom/symbol
+> 1           % int
+> 0x2         % int
+> 1.0         % float
+> `atom       % atom/symbol
 > 'some atom' # atom/symbol
-> "string"    # str
-> []          # list
-> {}          # tuple
-> #[]         # dict
+> "string"    % str
+> []          % list
+> {}          % tuple
+> #[]         % dict
 ```
 
 #### Bytes literal
