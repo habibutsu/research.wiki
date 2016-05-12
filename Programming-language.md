@@ -70,7 +70,7 @@ But you can rebind name
 
 ### Loops
 
-```go
+```python
 while i in range(1, 10):
     pass
 
