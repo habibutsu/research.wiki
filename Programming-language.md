@@ -11,6 +11,7 @@ YAPL - Yet another programming language
 > 'some atom'        # atom/symbol
 > "string"           # str
 > {"a", "b", "c"}    # tuple
+> {'x': 10, 'y': 20} # name tuple
 > [1, 2, 3]          # list
 > ["key": "value"]   # dict
 > ["key"=>"value"]   # dict (variants 2)
