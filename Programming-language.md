@@ -66,6 +66,20 @@ But you can rebind name
 "some value"
 > 
 ```
+## Control structures
+
+### Loops
+
+```go
+while i in range(1, 10):
+    pass
+
+while i < 10:
+    pass
+
+while true:
+    pass
+```
 
 ###  Functions
 
