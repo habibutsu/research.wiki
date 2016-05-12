@@ -12,7 +12,8 @@ YAPL - Yet another programming language
 > "string"           # str
 > {"a", "b", "c"}    # tuple
 > [1, 2, 3]          # list
-> ['key'=>"value"]   # dict
+> ["key": "value"]   # dict
+> ["key"=>"value"]   # dict (variants 2)
 ```
 
 #### Bytes literal
@@ -81,7 +82,14 @@ while true:
     pass
 ```
 
-###  Functions
+### List Comprehensions
+
+```
+> [a + 1 while a in range(1, 2)]
+[2,3]
+```
+
+##  Functions
 
 ```python
 def square(value: int) -> int:
