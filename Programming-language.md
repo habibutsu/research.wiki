@@ -12,6 +12,9 @@ YAPL - Yet another programming language
 > "string"           # str
 > {"a", "b", "c"}    # tuple
 > {'x': 10, 'y': 20} # name tuple
+> point = {'x': 10, 'y': 20}
+> point.x
+10
 > [1, 2, 3]          # list
 > ["key": "value"]   # dict
 > ["key"=>"value"]   # dict (variants 2)
