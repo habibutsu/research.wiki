@@ -15,9 +15,12 @@ YAPL - Yet another programming language
 > point = {'x': 10, 'y': 20}
 > point.x
 10
-> [1, 2, 3]          # list
-> ["key": "value"]   # dict
-> ["key"=>"value"]   # dict (variants 2)
+> l = [1, 2, 3]          # list
+> l[1]
+2
+> d = ["key": "value"]   # dict
+> d["key"]
+"value"
 ```
 
 #### Bytes literal
