@@ -10,9 +10,10 @@ YAPL - Yet another programming language
 > 1.0                # float
 > 'some atom'        # atom/symbol
 > "string"           # str
-> {"a", "b", "c"}    # tuple
-> {'x': 10, 'y': 20} # named tuple
-> point = {'x': 10, 'y': 20}
+> t = {"a", "b", "c"}    # tuple
+> t[0]
+"a"
+> point = {'x': 10, 'y': 20} # named tuple
 > point.x
 10
 > l = [1, 2, 3]          # list
