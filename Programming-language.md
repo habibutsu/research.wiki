@@ -8,7 +8,7 @@ YAPL - Yet another programming language
 > 1                  # int
 > 0x32               # int
 > 1.0                # float
-> 'some atom'        # atom/symbol
+> 'some atom'        # atom/symbol (the string that cached in memory)
 > "string"           # str
 > t = {"a", "b", "c"}    # tuple
 > t[0]
