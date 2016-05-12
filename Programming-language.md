@@ -11,7 +11,7 @@ YAPL - Yet another programming language
 > 'some atom'        # atom/symbol
 > "string"           # str
 > {"a", "b", "c"}    # tuple
-> {'x': 10, 'y': 20} # name tuple
+> {'x': 10, 'y': 20} # named tuple
 > point = {'x': 10, 'y': 20}
 > point.x
 10
