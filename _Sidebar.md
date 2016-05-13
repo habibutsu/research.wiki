@@ -2,3 +2,4 @@
 * [API-Gateway](API-Gateway)
 * [Algorithms](Algorithms)
 * [Programming-language](Programming-language)
+  * [Types](Programming-language/Types)
