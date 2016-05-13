@@ -10,17 +10,16 @@ JD aka JuDe
 > 1.0                # float
 > 'some atom'        # atom/symbol (the string that cached in memory)
 > "string"           # str
-> t = {"a", "b", "c"}    # tuple
+> t = {"a", "b", "c"}    # set
 > t[0]
 "a"
-> point = {'x': 10, 'y': 20} # named tuple
-> point.x
-10
 > l = [1, 2, 3]          # list
 > l[1]
 2
 > d = ["key": "value"]   # dict
 > d["key"]
+"value"
+> d.key
 "value"
 ```
 
