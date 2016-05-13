@@ -1,4 +1,4 @@
-JD
+JD aka JuDe
 
 * optional typing
 
