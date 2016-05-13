@@ -1,8 +1,15 @@
 # Types
 
 ```python
-type Point(x, y):
-    noop
+type Point(x, y);
+```
+
+```python
+type Rectangle(x, y, w, h) as this:
+    x1 = x
+    y1 = y
+    x2 = x + w
+    y2 = y + h
 ```
 
 ```python
