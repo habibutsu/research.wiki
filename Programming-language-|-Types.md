@@ -1,6 +1,6 @@
 # Types
 
-```
+```python
 type Point(x, y):
     noop
 ```
