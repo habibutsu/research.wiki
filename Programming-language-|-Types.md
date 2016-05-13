@@ -1,13 +1,13 @@
 # Types
 
 ```python
-type Circle2x{T}(x:T, y:T, r:T):
+type Circle2x{T}(x:T, y:T, r:T) as self:
     x
     y
     r = r * 2
 
     def area() -> T:
-        3.1415 * r * r
+        3.1415 * self.r * r
 ```
 
 ```python
