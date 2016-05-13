@@ -6,7 +6,7 @@ type Circle2x{T}(x:T, y:T, r:T):
     y
     r = r * 2
 
-    def area() -> int:
+    def area() -> T:
         3.1415 * r * r
 ```
 
