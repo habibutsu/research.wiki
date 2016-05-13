@@ -1,9 +1,12 @@
 # Types
 
+```
+type Point(x, y):
+    noop
+```
+
 ```python
 type Circle2x{T}(x:T, y:T, r:T) as self:
-    x
-    y
     r = r * 2
 
     def area() -> T:
