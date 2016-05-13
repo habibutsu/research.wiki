@@ -1,4 +1,4 @@
-YAPL - Yet another programming language
+JD
 
 * optional typing
 
