@@ -13,6 +13,7 @@ JD aka JuDe
 > t = {"a", "b", "c"}    # set
 > t[0]
 "a"
+> <1,2,3>                # tuple
 > l = [1, 2, 3]          # list
 > l[1]
 2
