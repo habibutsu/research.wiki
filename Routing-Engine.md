@@ -1,5 +1,3 @@
-# Routing engine
-
 Как написать свой routing engine за пару часов
 
 ## Подготовка данных
