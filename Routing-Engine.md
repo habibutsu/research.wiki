@@ -26,7 +26,7 @@ apt-get install -y osm2pgsql osmctools osmium-tool
 
 ### metro extracts
 
-Предоставляет выгрузку городов
+Предоставляет еженедельную выгрузку городов
 
 ### OpenStreetMap API
 
