@@ -39,3 +39,7 @@ API к OpenStreetMap данным. Кроме всего прочего такж
 ```
 wget https://www.openstreetmap.org/api/0.6/relation/59195/full -O minsk_belarus.osm
 ```
+
+# Теоретические основы
+
+Для дальнейшей
