@@ -30,3 +30,10 @@
 * Шумогенерация
   * GaussianNoise
   * GaussianDropout
+
+# Статьи
+
+* https://www.packtpub.com/books/content/training-neural-networks-efficiently-using-keras
+* http://machinelearningmastery.com/tutorial-first-neural-network-python-keras/
+* https://uwaterloo.ca/data-science/sites/ca.data-science/files/uploads/files/keras_tutorial.pdf
+* https://www.microway.com/hpc-tech-tips/keras-theano-deep-learning-frameworks/
