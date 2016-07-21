@@ -8,19 +8,25 @@
 
 * [osmconvert](http://wiki.openstreetmap.org/wiki/Osmconvert) - утилита для конвертирования OpenStreetMap файлов
 * [osmfilter](http://wiki.openstreetmap.org/wiki/Osmfilter)
-* osm2pgsql
-* osmium
+* [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql) - утилита для конвертирования и загрузки OpenStreetMap данных в [PostgreSQL](https://www.postgresql.org/) с установленным расширением [postGIS](http://postgis.net/)
+* [osmium](http://osmcode.org/osmium/) - утилита 
+
+### Установка
+
+```
+apt-get install -y osm2pgsql osmctools osmium-tool
+```
 
 ## Источники
 
 Для выгрузки данных можно воспользоваться одним из двух способов:
 
-1. metro extracts
-2. OpenStreetMap API
+1. [metro extracts](https://mapzen.com/data/metro-extracts/)
+2. [OpenStreetMap API](http://wiki.openstreetmap.org/wiki/API_v0.6)
 
 ### metro extracts
 
-Выгрузка городов https://mapzen.com/data/metro-extracts/
+Предоставляет выгрузку городов
 
 ### OpenStreetMap API
 
