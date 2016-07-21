@@ -11,7 +11,7 @@
 * [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql) - утилита для конвертирования и загрузки OpenStreetMap данных в [PostgreSQL](https://www.postgresql.org/) с установленным расширением [postGIS](http://postgis.net/)
 * [osmium](http://osmcode.org/osmium/) - утилита 
 
-### Установка
+Для установки может быть выполнена следующая команда
 
 ```
 apt-get install -y osm2pgsql osmctools osmium-tool
