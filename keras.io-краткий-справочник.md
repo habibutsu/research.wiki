@@ -23,6 +23,7 @@
   * GRU - Gated Recurrent Unit
   * LSTM - долгая краткосрочная память (Long Short-Term Memory)
     * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+    * [LSTM Networks for Sentiment Analysis](http://deeplearning.net/tutorial/lstm.html)
 
 * Свертка
 
