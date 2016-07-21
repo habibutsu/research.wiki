@@ -28,5 +28,14 @@ apt-get install -y osm2pgsql osmctools osmium-tool
 
 Предоставляет еженедельную выгрузку городов
 
+Пример:
+```
+wget https://s3.amazonaws.com/metro-extracts.mapzen.com/minsk_belarus.osm.pbf
+```
+
 ### OpenStreetMap API
 
+API к OpenStreetMap данным. Кроме всего прочего также позволяет выгружать определенные области, например [Минск](https://www.openstreetmap.org/relation/59195) можно выгрузить следующим образом:
+```
+wget https://www.openstreetmap.org/api/0.6/relation/59195/full -O 59195.osm
+```
