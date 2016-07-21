@@ -9,7 +9,7 @@
 * [osmconvert](http://wiki.openstreetmap.org/wiki/Osmconvert) - утилита для конвертирования OpenStreetMap файлов
 * [osmfilter](http://wiki.openstreetmap.org/wiki/Osmfilter)
 * [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql) - утилита для конвертирования и загрузки OpenStreetMap данных в [PostgreSQL](https://www.postgresql.org/) с установленным расширением [postGIS](http://postgis.net/)
-* [osmium](http://osmcode.org/osmium/) - утилита 
+* [osmium](http://osmcode.org/osmium/) - утилита для конвертирования и объединения OpenStreetMap файлов
 
 Для установки может быть выполнена следующая команда
 
