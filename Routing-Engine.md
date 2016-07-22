@@ -42,7 +42,7 @@ wget https://www.openstreetmap.org/api/0.6/relation/59195/full -O minsk_belarus.
 
 # Теоретические основы
 
-Для того чтобы двигаться дальше нужно знать некоторые базовые алгоритмы которые будут используются
+Для того чтобы двигаться дальше нужно знать некоторые базовые алгоритмы которые будут использоваться
 
 * [Contraction hierarchies](https://en.wikipedia.org/wiki/Contraction_hierarchies)
 * [Contraction Hierarchies: Faster and Simpler
@@ -51,3 +51,4 @@ Hierarchical Routing in Road Networks](http://algo2.iti.kit.edu/schultes/hwy/con
 * [Hidden Markov model](https://en.wikipedia.org/wiki/Hidden_Markov_model)
 * [Hidden Markov Map Matching Through Noise and Sparseness](http://research.microsoft.com/en-us/um/people/jckrumm/Publications%202009/map%20matching%20ACM%20GIS%20camera%20ready.pdf)
 * [Online map-matching based on Hidden Markov model for real-time traffic sensing applications](http://www.mit.edu/~jaillet/general/map_matching_itsc2012-final.pdf)
+* [R-tree](https://en.wikipedia.org/wiki/R-tree)
