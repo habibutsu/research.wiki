@@ -17,14 +17,16 @@
 apt-get install -y osm2pgsql osmctools osmium-tool
 ```
 
-## Источники
+## Данные
+
+### GIS-данные
 
 Для выгрузки данных можно воспользоваться одним из двух способов:
 
 1. [metro extracts](https://mapzen.com/data/metro-extracts/)
 2. [OpenStreetMap API](http://wiki.openstreetmap.org/wiki/API_v0.6)
 
-### metro extracts
+#### metro extracts
 
 Предоставляет еженедельную выгрузку городов
 
@@ -39,6 +41,21 @@ API к OpenStreetMap данным. Кроме всего прочего такж
 ```
 wget https://www.openstreetmap.org/api/0.6/relation/59195/full -O minsk_belarus.osm
 ```
+
+### Поездки
+
+data-set с поездками можно взять на https://data.cityofnewyork.uss или http://www.nyc.gov
+
+Пример
+```
+wget \
+    https://data.cityofnewyork.us/api/views/2np7-5jsg/rows.csv?accessType=DOWNLOAD \
+    2014_Green_Taxi_Trip_Data.csv
+```
+
+Или на странице
+http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml
+
 
 # Теоретические основы
 
