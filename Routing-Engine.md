@@ -35,10 +35,6 @@ apt-get install -y osm2pgsql osmctools osmium-tool
 wget https://s3.amazonaws.com/metro-extracts.mapzen.com/minsk_belarus.osm.pbf
 ```
 
-#### Данные по трафику
-
-http://data.beta.nyc/dataset/nyc-real-time-traffic-speed-data-feed-archived
-
 ### OpenStreetMap API
 
 API к OpenStreetMap данным. Кроме всего прочего также позволяет выгружать определенные области, например [Минск](https://www.openstreetmap.org/relation/59195) можно выгрузить следующим образом:
@@ -60,6 +56,9 @@ wget \
 Или на странице
 http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml
 
+### Трафик
+
+http://data.beta.nyc/dataset/nyc-real-time-traffic-speed-data-feed-archived
 
 # Теоретические основы
 
