@@ -10,6 +10,9 @@
 
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 
+router
+http://musuk.guru/blog/raspberry-pi/raspberry-pi-2-wifi-router
+https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
 
 # Links
 
