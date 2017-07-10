@@ -16,6 +16,10 @@ https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostap
 
 # Links
 
+## Schematic
+
+* http://www.getchip.net/posts/062-kak-podklyuchit-k-mikrokontrolleru-nagruzku/
+
 ## Raspberry PI
 
 * https://learn.adafruit.com/category/learn-raspberry-pi
