@@ -16,6 +16,10 @@ https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostap
 
 # Links
 
+## Raspberry PI
+
+* https://learn.adafruit.com/category/learn-raspberry-pi
+
 ## Arduino
 
 * http://virtualbreadboard.com/DocView.html?doc=Downloads/Downloads
