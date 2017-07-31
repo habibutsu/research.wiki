@@ -23,6 +23,8 @@ https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostap
 ## Raspberry PI
 
 * https://learn.adafruit.com/category/learn-raspberry-pi
+* https://ph0en1x.net/87-l298-and-raspberry-pi-stepper-and-dc-motor.html
+* 
 
 ## Arduino
 
