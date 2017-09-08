@@ -64,6 +64,7 @@ http://data.beta.nyc/dataset/nyc-real-time-traffic-speed-data-feed-archived
 
 Для того чтобы двигаться дальше нужно знать некоторые базовые алгоритмы которые будут использоваться
 
+* [EfficientRoutePlanningSS2012](http://ad-wiki.informatik.uni-freiburg.de/teaching/EfficientRoutePlanningSS2012)
 * [Contraction hierarchies](https://en.wikipedia.org/wiki/Contraction_hierarchies)
 * [Contraction Hierarchies: Faster and Simpler
 Hierarchical Routing in Road Networks](http://algo2.iti.kit.edu/schultes/hwy/contract.pdf)
