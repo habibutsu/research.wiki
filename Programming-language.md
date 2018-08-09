@@ -17,7 +17,7 @@ JD aka JuDe
 > l = [1, 2, 3]          # list
 > l[1]
 2
-> d = ["key": "value"]   # dict
+> d = {"key": "value"}   # dict
 > d["key"]
 "value"
 > d.key
