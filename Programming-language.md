@@ -8,7 +8,7 @@ JD aka JuDe
 > 1                  # int
 > 0x32               # int
 > 1.0                # float
-> 'some atom'        # atom/symbol (the string that cached in memory)
+> 'some atom'        # atom/symbol (the string that cached in memory), maximum length 255
 > "string"           # str
 > t = {"a", "b", "c"}    # set
 > t[0]
