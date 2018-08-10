@@ -68,9 +68,9 @@ But you can rebind name
 
 
 ```elixir
-> ok_result = {:ok, "some value"}
-> error_result = {:error, "some reason"}
-> {:ok, v} = ok_result
+> ok_result = <'ok', "some value">
+> error_result = <'error', "some reason">
+> <'ok', v> = ok_result
 > v
 "some value"
 > 
