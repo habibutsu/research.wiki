@@ -5,7 +5,7 @@ type Point(x, y);
 ```
 
 ```python
-type Rectangle(x, y, w, h) as this:
+type Rectangle(x, y, w, h):
     x1 = x
     y1 = y
     x2 = x + w
@@ -13,11 +13,11 @@ type Rectangle(x, y, w, h) as this:
 ```
 
 ```python
-type Circle2x{T}(x:T, y:T, r:T) as self:
+type Circle2x{T}(x:T, y:T, r:T):
     r = r * 2
 
     def area() -> T:
-        3.1415 * self.r * r
+        3.1415 * r * r
 ```
 
 ```python
