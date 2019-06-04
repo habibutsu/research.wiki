@@ -21,10 +21,10 @@ type Circle2x{T}(x:T, y:T, r:T):
 ```
 
 ```python
-type Functor{a,b} as f:
+type Functor{a,b}:
 
-    #def fmap :: (a -> b) -> f a -> f b
-    def fmap(fn: (a->b), arg: a) -> b: pass
+    # def fmap :: (a -> b) -> f a -> f b
+    def fmap(fn: (a -> b), arg: a) -> b: pass
 
 #fmap _ Nothing       = Nothing
 # fmap f (Just a)      = Just (f a)
